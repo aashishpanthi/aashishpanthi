@@ -1,6 +1,6 @@
 - 👋 Hi, I’m @aashishpanthi
-- I am a full-stack web developer and have work experience in React.js, Next.js, and other JS libraries.
-- Find me on [LinkedIn](https://www.linkedin.com/in/aashishpanthi/), and [Hashnode](https://hashnode.com/@aashishpanthi).
+- I am a full-stack developer and have work experience in React.js, Next.js, GitHub Workflows, and more.
+- Find me on [LinkedIn](https://www.linkedin.com/in/aashishpanthi/).
 
  <!---
  ---
